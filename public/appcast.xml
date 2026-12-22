@@ -4,21 +4,22 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>FlowTree</title>
         <item>
-            <title>0.5.3</title>
-            <pubDate>Tue, 24 Nov 2026 11:48:10 +0000</pubDate>
+            <title>0.5.4</title>
+            <pubDate>Tue, 22 Dec 2026 13:46:47 +0000</pubDate>
             <link>https://nebuliftapp.github.io/flowtree-website/download/</link>
-            <sparkle:version>24</sparkle:version>
-            <sparkle:shortVersionString>0.5.3</sparkle:shortVersionString>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>0.5.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[- Review comments now belong to the branch they were left on, so switching branches in the project checkout no longer shows comments from other branches.
-- Passwords and tokens are hidden from git error messages.
-- Terminal activity is checked less often, which uses less power.
+            <description sparkle:format="markdown"><![CDATA[- Move a terminal tab to another worktree from the tab's context menu. The session keeps running.
+- Rename a local branch from the branch list. Its upstream, checkout, pins and groups carry over.
+- When you create a worktree, you can change its folder name, and Tab moves through the form in order.
+- The picker for files copied into new worktrees now groups them into folders, shows their sizes, and flags large or sensitive files, so it stays usable on large repositories.
 ]]></description>
-            <enclosure url="https://github.com/NebuliftApp/flowtree-website/releases/download/v0.5.3/FlowTree.dmg" length="16060326" type="application/octet-stream" sparkle:edSignature="QUKbn9mX3AQgcASUzO+XHc/axmY4uGQDJem1XBS6GKV6ARtS1/HcjS2UlBI1y6ZzYJ7SATdEDZEytWZGxJMfDg=="></enclosure>
+            <enclosure url="https://github.com/NebuliftApp/flowtree-website/releases/download/v0.5.4/FlowTree.dmg" length="19049303" type="application/octet-stream" sparkle:edSignature="rJ8MxYKn6R/zRVuXI5M0ArlABoRgGM/IgcB8U3VSsV6rJ9rcgLkVrk28j2YKxn4zpWIDBvFfwxjYFy1N0agDAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Fu1sva4F0CFZcX7NlftB2cQhKMcAQijegtXpF5BVy/U5wFPT+i4FonhJaW6tvtPrTRxgBlWF0ggRY8ZUM6ePAA==
-length: 1566
+edSignature: HH3tB3AvgSMJxFS5m5Dqh0k7HHcWHOMa4tn1te6XeaSdv/cyTQISCQDEkrigldEXpoC0yAleGxRJEY/Rj94NAA==
+length: 1762
 -->
